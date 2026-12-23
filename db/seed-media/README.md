@@ -6,11 +6,11 @@ copies them into `uploads/`, which is where the app reads and writes media in lo
 | Folder       | Files                                  |
 | ------------ | -------------------------------------- |
 | `profiles/`  | 6 profile pictures (JPEG, 400×400)     |
-| `images/`    | 9 post images (JPEG, 1600 px wide)     |
+| `images/`    | 11 post images (JPEG, 1600 px wide)    |
 | `videos/`    | 2 short clips (MP4, H.264, 960×540)    |
 | `documents/` | 2 PDF attachments                      |
 
-Total size is about 1.3 MB.
+Total size is about 1.5 MB.
 
 ## Licence
 

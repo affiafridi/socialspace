@@ -151,7 +151,7 @@ All six accounts use the password **`demo1234`**.
 | `mohammad` | Mohammad | `mohammad@socialspace.test` |
 | `zayyan`   | Zayyan   | `zayyan@socialspace.test`   |
 
-The seed contains 17 posts (9 images, 2 videos, 2 PDFs), 31 comments and 58 likes. Timestamps are relative to when the seed runs, so the feed always looks recent.
+The seed contains 20 posts (11 images, 2 videos, 2 PDFs), 38 comments and 70 likes. Timestamps are relative to when the seed runs, so the feed always looks recent.
 
 These accounts are for demonstration. Before sharing a public URL, change their passwords or remove them.
 
@@ -418,7 +418,7 @@ The app is ready for a small server or platform plan: one process, a configurabl
 - The health path is set under **Deployments → Settings → Health and caching**. A new version goes live once the path answers within 90 seconds.
 - By default every push to the connected branch deploys automatically.
 - Managed PostgreSQL is version 17 and requires TLS. The connection string ends in `?sslmode=require`, which this app honours.
-- The Always Free plan includes one PostgreSQL database (1 GB), 10 GB of U3 storage and 1 GB of KV. The demo database is well under 1 MB and the demo media is about 1.3 MB.
+- The Always Free plan includes one PostgreSQL database (1 GB), 10 GB of U3 storage and 1 GB of KV. The demo database is well under 1 MB and the demo media is about 1.5 MB.
 
 **Before object storage is set up**
 
